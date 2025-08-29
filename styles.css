@@ -1,0 +1,364 @@
+body {
+  margin: 0;
+  background-color: rgb(112, 112, 112);
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+nav {
+  font-family: "ryzes";
+  position: absolute;
+  display: flex;
+  background-color: transparent;
+  width: 100%;
+  min-height: 10%;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1% 0;
+  z-index: 100;
+  top: 0;
+}
+
+.harmburger {
+  display: none;
+  cursor: pointer;
+  width: 34px;
+}
+
+.harmburger .bar {
+  flex-basis: 100%;
+  height: 4px;
+  background-color: rgb(255, 255, 255);
+  margin: 3px;
+}
+main {
+  width: min(1400px, 100vw);
+  margin: auto;
+  padding: 20px;
+  font-family: "Roboto Mono";
+}
+
+.links {
+  background-color: rgba(225, 225, 225, 0.1);
+  backdrop-filter: blur(2px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0px 25px 45px rgba(0, 0, 0, 0.8);
+  border-radius: 15px;
+  width: 580px;
+  height: 60px;
+  margin: auto;
+}
+
+.links .nav-button {
+  font-size: 15px;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  line-height: 50px;
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  text-align: center;
+  font-weight: bold;
+  transition: color 0.5s;
+}
+
+.nav-button:hover {
+  color: white;
+}
+
+.links .animation {
+  position: relative;
+  height: 100%;
+  top: -50px;
+  z-index: 0;
+  background-color: rgba(0, 204, 255, 0);
+  backdrop-filter: blur(3px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0px 25px 45px rgba(0, 0, 0, 0.8);
+  border-radius: 15px;
+  transition: all 0.5s ease 0s;
+}
+
+.nav-button:nth-child(1) {
+  width: 110px;
+}
+
+.links .start-home,
+.nav-button:nth-child(1):hover ~ .animation {
+  width: 110px;
+  left: 0;
+}
+
+.nav-button:nth-child(2) {
+  width: 110px;
+}
+
+.links .start-about,
+.nav-button:nth-child(2):hover ~ .animation {
+  width: 110px;
+  left: 112px;
+}
+
+.nav-button:nth-child(3) {
+  width: 110px;
+}
+
+.links .start-project,
+.nav-button:nth-child(3):hover ~ .animation {
+  width: 110px;
+  left: 225px;
+}
+
+.nav-button:nth-child(4) {
+  width: 100px;
+}
+
+.links .start-skill,
+.nav-button:nth-child(4):hover ~ .animation {
+  width: 110px;
+  left: 335px;
+}
+
+.nav-button:nth-child(5) {
+  width: 130px;
+}
+
+.links .start-contact,
+.nav-button:nth-child(5):hover ~ .animation {
+  width: 130px;
+  left: 450px;
+}
+
+.banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+.banner .content .title {
+  font-family: "Hello Bonia Serif";
+  font-size: 9em;
+}
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+.banner-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+.banner .content {
+  position: relative;
+  z-index: 1;
+}
+
+.grid figure img {
+  width: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(var(--row), 100px);
+  margin-top: 50px;
+  gap: 50px;
+}
+.grid-1 figure:nth-child(1) {
+  grid-column: 2 / 6;
+  grid-row: 1;
+}
+.grid-1 figure:nth-child(2) {
+  grid-column: 3 / 5;
+  grid-row: 1;
+}
+.grid-1 h2:nth-child(3) {
+  font-size: 7em;
+  grid-column: 1 / 7;
+  text-align: center;
+  grid-row: 5;
+  z-index: 1;
+}
+.grid-1 {
+  --row: 2;
+}
+.grid-2 {
+  --row: 8;
+  font-size: 1.7em;
+}
+.grid-2 div:nth-child(1) {
+  grid-column: 1 / 4;
+  grid-row: 3;
+}
+.grid-2 div:nth-child(2) {
+  grid-column: 4 / 7;
+  grid-row: 1;
+}
+.grid-2 div:nth-child(3) {
+  grid-column: 4 / 7;
+  grid-row: 4;
+}
+.grid-2 div:nth-child(4) {
+  grid-column: 1 / 4;
+  grid-row: 6;
+}
+.grid-3 {
+  --row: 6;
+  font-size: 10em;
+}
+.grid-3 div {
+  grid-column: 2/ 6;
+  text-wrap: nowrap;
+}
+.grid-3 div:nth-child(even) {
+  text-align: right;
+}
+.grid-3 div:nth-child(5) {
+  grid-column: 1/ 6;
+}
+.grid-3 div:nth-child(4) {
+  grid-column: 1/ 7;
+}
+
+.autoRotate {
+  animation: autoRotateAnimation;
+  animation-timeline: view();
+}
+@keyframes autoRotateAnimation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.autoShow {
+  animation: autoShowAnimation both;
+  animation-timeline: view(70% 5%);
+}
+@keyframes autoShowAnimation {
+  from {
+    opacity: 0;
+    transform: translateY(200px) scale(0.3);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.autoBLur {
+  animation: autoBLurAnimation linear both;
+  animation-timeline: view();
+}
+@keyframes autoBLurAnimation {
+  0% {
+    filter: blur(40px);
+  }
+  45%,
+  55% {
+    filter: blur(0px);
+  }
+  100% {
+    filter: blur(40px);
+  }
+}
+.projects-section {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 4rem 2rem;
+  border-radius: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  margin: 3rem 0;
+}
+.projects-title {
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px #0004;
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+.project-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.22);
+}
+.project-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid #fff2;
+}
+.project-content {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.project-name {
+  color: #fbc531;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.project-desc {
+  color: #eee;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+.project-link {
+  align-self: flex-start;
+  background: #fbc531;
+  color: #16213e;
+  padding: 0.5rem 1.2rem;
+  border-radius: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+  font-family: "Roboto Mono", monospace;
+}
+.project-link:hover {
+  background: #fff;
+  color: #1a1a2e;
+}
+@media (max-width: 700px) {
+  .projects-section {
+    padding: 2rem 0.5rem;
+  }
+  .project-image {
+    height: 140px;
+  }
+}
